@@ -2,4 +2,4 @@
 
 ## AssertJ
 
-https://github.com/assertj/assertj-core/pull/2465 not merged
+https://github.com/assertj/assertj-core/pull/2465 merged 👍 
