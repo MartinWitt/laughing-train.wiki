@@ -3,3 +3,7 @@
 ## AssertJ
 
 https://github.com/assertj/assertj-core/pull/2465 merged 👍 
+
+## Spoon
+
+https://github.com/INRIA/spoon/issues/3919 a lot of merged 👍 
