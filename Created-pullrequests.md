@@ -2,8 +2,8 @@
 
 ## AssertJ
 
-https://github.com/assertj/assertj-core/pull/2465 merged 👍 
-https://github.com/assertj/assertj/pull/2763
+https://github.com/assertj/assertj-core/pull/2465 merged 👍   
+https://github.com/assertj/assertj/pull/2763  
 
 ## Spoon
 
@@ -11,5 +11,5 @@ https://github.com/INRIA/spoon/issues/3919 a lot of PRs merged 👍
 
 ## Landlord
 
-https://github.com/LandlordPlugin/LandLord/pull/132
+https://github.com/LandlordPlugin/LandLord/pull/132  
 https://github.com/LandlordPlugin/LandLord/pull/133
