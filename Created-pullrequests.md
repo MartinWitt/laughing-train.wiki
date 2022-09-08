@@ -10,4 +10,4 @@ https://github.com/INRIA/spoon/issues/3919 a lot of PRs merged 👍
 
 ## Landlord
 
-https://github.com/LandlordPlugin/LandLord/pull/132#pullrequestreview-1101374561
+https://github.com/LandlordPlugin/LandLord/pull/132
