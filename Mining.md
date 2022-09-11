@@ -6,4 +6,5 @@ https://github.com/ReactiveX/RxJava
 https://github.com/eclipse-vertx/vert.x  
 https://github.com/assertj/assertj  
 https://github.com/junit-pioneer/junit-pioneer  
+https://github.com/INRIA/spoon  
 <!-- reposEnd -->
