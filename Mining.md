@@ -8,4 +8,5 @@ https://github.com/assertj/assertj
 https://github.com/junit-pioneer/junit-pioneer  
 https://github.com/INRIA/spoon  
 https://github.com/google/guava  
+https://github.com/chrisliebot/classic  
 <!-- reposEnd -->
