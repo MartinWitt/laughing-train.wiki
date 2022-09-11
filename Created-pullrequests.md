@@ -13,5 +13,6 @@ https://github.com/INRIA/spoon/pull/4855
 ## Landlord
 
 https://github.com/LandlordPlugin/LandLord/pull/132  
-https://github.com/LandlordPlugin/LandLord/pull/133
-https://github.com/LandlordPlugin/LandLord/pull/134
+https://github.com/LandlordPlugin/LandLord/pull/133  
+https://github.com/LandlordPlugin/LandLord/pull/134  
+https://github.com/LandlordPlugin/LandLord/pull/135  
