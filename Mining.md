@@ -9,4 +9,5 @@ https://github.com/junit-pioneer/junit-pioneer
 https://github.com/INRIA/spoon  
 https://github.com/google/guava  
 https://github.com/chrisliebot/classic  
+https://github.com/junit-team/junit5  
 <!-- reposEnd -->
