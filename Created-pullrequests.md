@@ -13,3 +13,4 @@ https://github.com/INRIA/spoon/issues/3919 a lot of PRs merged 👍
 
 https://github.com/LandlordPlugin/LandLord/pull/132  
 https://github.com/LandlordPlugin/LandLord/pull/133
+https://github.com/LandlordPlugin/LandLord/pull/134
