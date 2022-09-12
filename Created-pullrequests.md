@@ -21,3 +21,6 @@ https://github.com/LandlordPlugin/LandLord/pull/135
 
 ## quarkus-github-app
 https://github.com/quarkiverse/quarkus-github-app/pull/365
+
+## Guava
+https://github.com/google/guava/pull/6171
