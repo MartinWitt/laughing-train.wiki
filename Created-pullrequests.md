@@ -18,3 +18,6 @@ https://github.com/LandlordPlugin/LandLord/pull/132
 https://github.com/LandlordPlugin/LandLord/pull/133  
 https://github.com/LandlordPlugin/LandLord/pull/134  
 https://github.com/LandlordPlugin/LandLord/pull/135  
+
+## quarkus-github-app
+https://github.com/quarkiverse/quarkus-github-app/pull/365
