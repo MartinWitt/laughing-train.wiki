@@ -11,4 +11,5 @@ https://github.com/google/guava
 https://github.com/chrisliebot/classic  
 https://github.com/junit-team/junit5  
 https://github.com/eclipse/eclipse.jdt.ls  
+https://github.com/eclipse-jdt/eclipse.jdt.core  
 <!-- reposEnd -->
